@@ -1,0 +1,2 @@
+install:
+  - sbt clean +publishM2
